@@ -68,7 +68,7 @@ type Student = {
 
 function App() {
 
-    const [screen, setScreen] = useState<Screen>("recruiter-dashboard");
+    const [screen, setScreen] = useState<Screen>("student-dashboard");
     const [role, setRole] = useState<Role>(null);
     const [selectedStudent, setSelectedStudent] = useState<Student | null>(null);
 
